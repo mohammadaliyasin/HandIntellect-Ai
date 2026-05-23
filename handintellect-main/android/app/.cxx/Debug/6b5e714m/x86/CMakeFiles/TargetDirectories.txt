@@ -1,0 +1,2 @@
+C:/rflutter/handintellect/android/app/.cxx/Debug/6b5e714m/x86/CMakeFiles/edit_cache.dir
+C:/rflutter/handintellect/android/app/.cxx/Debug/6b5e714m/x86/CMakeFiles/rebuild_cache.dir
